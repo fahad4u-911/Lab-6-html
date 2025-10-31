@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Feedback</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>Do You Like This?</h1>
+
+    <div class="votes">
+      <button id="likeBtn">👍 Like</button>
+      <span id="likeCount">0</span>
+
+      <button id="dislikeBtn">👎 Dislike</button>
+      <span id="dislikeCount">0</span>
+    </div>
+
+    <div class="status" id="statusMsg"></div>
+
+    <div class="commentBox">
+      <label for="commentInput">Your comment</label>
+      <input id="commentInput" type="text" maxlength="200" placeholder="Type something...">
+      <button id="sendComment">Send</button>
+    </div>
+
+    <div class="commentsArea">
+      <h2>Comments</h2>
+      <ul id="commentsList"></ul>
+    </div>
+
+    <button id="resetAll" class="resetBtn">Reset</button>
+    <div class="resetConfirm" id="resetConfirm"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

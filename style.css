@@ -1,0 +1,157 @@
+body {
+    background: #f2f2f2;
+    font-family: system-ui, Arial, sans-serif;
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+  }
+  
+  .card {
+    background: #fff;
+    width: 320px;
+    padding: 20px 24px;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  
+  h1 {
+    font-size: 20px;
+    margin: 0;
+    text-align: center;
+  }
+  
+  .votes {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  
+  .votes button {
+    flex: 1;
+    font-size: 16px;
+    background: #eaeaea;
+    border: 0;
+    border-radius: 10px;
+    padding: 10px 12px;
+    cursor: pointer;
+    transition: transform 0.08s;
+  }
+  
+  .votes button:active:not(:disabled) {
+    transform: scale(0.96);
+  }
+  
+  .votes button:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+  }
+  
+  .votes span {
+    width: 32px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 16px;
+  }
+  
+  .status {
+    min-height: 18px;
+    font-size: 14px;
+    text-align: center;
+    color: #333;
+  }
+  
+  .commentBox {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .commentBox label {
+    font-size: 14px;
+    font-weight: 500;
+  }
+  
+  .commentBox input {
+    padding: 10px 12px;
+    font-size: 14px;
+    border-radius: 8px;
+    border: 1px solid #bbb;
+    outline: none;
+  }
+  
+  .commentBox input:disabled {
+    background: #eee;
+  }
+  
+  .commentBox button {
+    font-size: 14px;
+    background: black;
+    color: white;
+    border: 0;
+    border-radius: 8px;
+    padding: 10px 12px;
+    cursor: pointer;
+    transition: opacity 0.1s;
+  }
+  
+  .commentBox button:disabled {
+    background: #999;
+    cursor: not-allowed;
+  }
+  
+  .commentsArea h2 {
+    font-size: 16px;
+    margin: 0;
+  }
+  
+  #commentsList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    max-height: 120px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+  }
+  
+  #commentsList li {
+    padding: 8px 10px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+    line-height: 1.4;
+    word-break: break-word;
+  }
+  
+  #commentsList li:last-child {
+    border-bottom: 0;
+  }
+  
+  .resetBtn {
+    border: 0;
+    background: #ff4d4d;
+    color: #fff;
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: opacity 0.1s;
+  }
+  
+  .resetBtn:active {
+    opacity: 0.8;
+  }
+  
+  .resetConfirm {
+    min-height: 16px;
+    text-align: center;
+    font-size: 13px;
+    color: #008000;
+  }
+  
